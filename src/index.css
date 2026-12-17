@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --g9: #14532d;
+  --g7: #15803d;
+  --g5: #22c55e;
+  --g1: #dcfce7;
+  --bg: #f6fbf7;
+  --card: #ffffff;
+  --tx: #12271a;
+  --mu: #5b7064;
+  --bd: #d6e6db;
+  --rd: #dc2626;
+  --am: #d97706;
+}
+
+.dark {
+  --bg: #0d1a12;
+  --card: #13241a;
+  --tx: #e6f3ea;
+  --mu: #93aa9b;
+  --bd: #244232;
+  --g1: #1b3a27;
+  --g9: #bbf7d0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--tx);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.tabular-nums, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  z-index: 1;
+}
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
